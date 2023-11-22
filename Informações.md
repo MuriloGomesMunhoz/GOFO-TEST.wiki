@@ -1,0 +1,1 @@
+O objetivo do software GOFO é facilitar o processo de reserva de quadras para jogadores e proprietários de quadras, economizando custos de transporte para reserva, tempo desperdiçado em transporte e esforço. E o software atende o administrador, o proprietário das quadras e o jogador para ajudar a tornar o cadastro das quadras fácil e organizado.
