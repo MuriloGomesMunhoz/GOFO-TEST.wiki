@@ -1,3 +1,4 @@
+## Caso de uso
 |                           | US01 - Registro de Novos Usuários |
 |---------------------------|------------------|
 | **ID da História**        | US01            |
