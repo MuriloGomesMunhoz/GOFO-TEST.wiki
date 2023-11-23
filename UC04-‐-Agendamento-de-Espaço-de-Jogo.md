@@ -14,8 +14,8 @@
    - O jogador acessa o sistema e escolhe um espaço de jogo disponível.
    - O jogador seleciona os horários desejados para a reserva.
 
-2. **Envio de Convites por E-mail:**
-   - O jogador envia convites por e-mail para sua equipe, informando sobre a reserva.
+2. **Envio de Convites por E-mail ou Número:**
+   - O jogador envia convites por e-mail ou número para sua equipe, informando sobre a reserva.
 
 3. **Confirmação da Reserva:**
    - O sistema confirma a reserva após o jogador escolher o espaço de jogo e horário.
