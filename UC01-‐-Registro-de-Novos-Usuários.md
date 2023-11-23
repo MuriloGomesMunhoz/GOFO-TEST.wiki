@@ -1,7 +1,7 @@
 ## Caso de uso
-|                           | US01 - Registro de Novos Usuários |
+|                           | UC01 - Registro de Novos Usuários |
 |---------------------------|------------------|
-| **ID da História**        | US01            |
+| **ID da História**        | UC01            |
 | **Nome**                  | Registro de Novos Usuários |
 | **Atores**                | Proprietário do Espaço de Jogo, Jogador |
 | **Descrição**             | Como um Jogador ou Proprietário do Espaço de Jogo, desejo inserir minhas informações para criar meu perfil. |
